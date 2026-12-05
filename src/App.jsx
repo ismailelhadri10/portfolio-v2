@@ -78,10 +78,10 @@ const DATA = {
     ["English", "Intermediate"],
   ],
   contact: {
-    email: "your-email@example.com", // TODO
-    phone: "+212 6 00 00 00 00", // TODO
+    email: "ismailelhadri10@gmail.com", // TODO
+    phone: "+212 714 064 270", // TODO
     github: "https://github.com/ismailelhadri10",
-    linkedin: "https://linkedin.com/in/your-profile", // TODO
+    linkedin: "https://www.linkedin.com/in/ismail-el-hadri-21a80b291/", // TODO
   },
 };
 
