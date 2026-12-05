@@ -58,8 +58,7 @@ const DATA = {
       points: [
         "Helped organize Competitive Programming workshops and competitions.",
         "Helped coordinate technical events and student activities.",
-        "Prepared communication materials and event announcements.",
-        "Worked with club members to promote programming and problem-solving.",
+        "Prepared communication materials and event announcements."
       ],
     },
     {
